@@ -37,10 +37,3 @@ Set these as environment variables before starting the app:
 | `KIOSK_CURRENCY` | `kr` | Currency shown after prices (set it to an empty value to show none) |
 | `KIOSK_PORT` | `5000` | Port of the website |
 | `KIOSK_DATA` | `data/kiosk.xlsx` | Where the Excel file is stored |
-
-## Online version
-
-`online/kiosk-online.html` is a browser-only version of the same app, published as a claude.ai page:
-https://claude.ai/artifact/77iR3B37bzDJZ8cN2PANgx
-
-It saves products, sales and deliveries to your claude.ai account instead of `data/kiosk.xlsx`, and creates the Excel report in the browser when you download it. To save space, sales and deliveries older than 7 days are packed into one record per day. They still appear in every report, but they can no longer be undone.
