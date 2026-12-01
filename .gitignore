@@ -1,0 +1,4 @@
+# The live data file stays on the kiosk computer, not in git
+data/
+__pycache__/
+.venv/
